@@ -1,6 +1,6 @@
 [package]
 name = "penshape"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Shapes for pen plotters and how they combine: union, difference, intersection, lines cut to a shape, outlines at a distance, joined strokes."
@@ -8,9 +8,26 @@ repository = "https://github.com/piLeoni/penshape"
 readme = "README.md"
 keywords = ["plotter", "geometry", "boolean", "clip", "offset"]
 categories = ["graphics", "algorithms"]
+exclude = ["bindings/*", ".github/*"]
+
+[workspace]
+members = ["bindings/python", "bindings/js"]
+
+[workspace.package]
+version = "0.1.1"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/piLeoni/penshape"
 
 [dependencies]
 geo = "0.33"
 
 [dev-dependencies]
 approx = "0.5"
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+[profile.release.package.penshape-js]
+opt-level = "s"

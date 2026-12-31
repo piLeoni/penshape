@@ -1,0 +1,16 @@
+[package]
+name = "penshape-python"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+name = "penshape"
+crate-type = ["cdylib"]
+
+[dependencies]
+penshape-core = { package = "penshape", path = "../.." }
+geo = "0.33"
+pyo3 = { version = "0.29", features = ["extension-module", "abi3-py39"] }

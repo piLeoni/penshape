@@ -1,0 +1,22 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "penshape"
+description = "Shapes for pen plotters and how they combine: union, difference, intersection, lines cut to a shape, outlines at a distance, joined strokes."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["plotter", "pen plotter", "geometry", "boolean", "clip", "offset", "axidraw"]
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Artistic Software",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/piLeoni/penshape"
+Repository = "https://github.com/piLeoni/penshape"

@@ -1,0 +1,19 @@
+{
+  "name": "penshape",
+  "version": "0.1.1",
+  "description": "Shapes for pen plotters and how they combine: union, difference, intersection, lines cut to a shape, outlines at a distance, joined strokes. WebAssembly, for Node and the browser.",
+  "keywords": ["plotter", "pen plotter", "geometry", "boolean", "clip", "offset", "axidraw", "wasm"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/piLeoni/penshape.git", "directory": "bindings/js" },
+  "homepage": "https://github.com/piLeoni/penshape",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "pkg/penshape_js.js", "pkg/wasm.js", "README.md", "LICENSE"],
+  "engines": { "node": ">= 18" },
+  "scripts": {
+    "build": "./build.sh",
+    "test": "node --test"
+  }
+}
