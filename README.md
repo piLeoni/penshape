@@ -20,4 +20,4 @@ let inside = clip_lines(&[line], &circle, false);
 
 It was taken out of [draw.land](https://draw.land), which uses it for its maps. Sibling of [penfill](https://github.com/piLeoni/penfill), which fills shapes with patterns.
 
-Not published yet, and its functions may still change.
+Its functions may still change.
